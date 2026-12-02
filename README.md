@@ -1,2 +1,10 @@
 # UAS Software Development
-UAS Software Development involves the design, development, and hardware integration of Unmanned Aircraft System(UAS). UAS software is important for the safe and efficient operation of the autonomous vehicle. Some UAS software development tasks includes: mission control customziation , analyzing staticistics, hardware integration, researching and testing.
+
+Unmanned aircraft systems (UAS) rely on software to connect aircraft hardware,
+support safe operation, and record data for review. This repository is an overview
+of UAS software development.
+
+- Customize mission control software.
+- Analyze system and test data.
+- Integrate software with aircraft hardware.
+- Research and test system behavior.
